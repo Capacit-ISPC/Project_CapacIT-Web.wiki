@@ -12,7 +12,7 @@ POO con Django-Python
 
 Proyecto anterior: Wordpress, HTML5, CSS3, BOOTSTRAP, JAVASCRIPT, POO con PYTHON, MySQL
 
-[Wiki](https://github.com/Capacit-ISPC/Project_Capacit/blob/main) 📖
+
 
 
 ## Autores ✒️

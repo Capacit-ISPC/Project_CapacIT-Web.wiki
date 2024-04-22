@@ -8,7 +8,7 @@ Se plantea la siguiente estructura de tabla en código Marckdown para realizar e
 
 | ID | Objetivo | Prioridad | Trazabilidad | Precondiciones | Entradas | Resultados Esperados | Resultados Reales |
 |----|----------|-----------|--------------|----------------|----------|-----------------------|-------------------|
-| CP1  | 
+| CP1  |  Ingresar a Web CapacIT sin datos de entrada | 1 |  Ingresar a Web CapacIT, presionar Login | Sitio de prueba Web CapacIT que esté cargado | Nombre de Usuario y Contraseña sin valor | Visualizar un mensaje que detalle que los campos deben tener valor | Se visualiza el siguiente mensaje:       | 
 
 | CP2  | 
 

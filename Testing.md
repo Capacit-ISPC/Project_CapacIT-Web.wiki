@@ -4,7 +4,7 @@
 
 * Planificar casos de prueba para la Web a desarrollar en el proyecto.
 
-Se plantea la siguiente estructura de tabla en código Marckdown para realizar el registro de los 3 casos de prueba
+Se plantea la siguiente estructura de tabla en código Marckdown para realizar el registro de los casos de prueba
 
 | ID | Objetivo | Prioridad | Trazabilidad | Precondiciones | Entradas | Resultados Esperados | Resultados Reales |
 |----|----------|-----------|--------------|----------------|----------|-----------------------|-------------------|

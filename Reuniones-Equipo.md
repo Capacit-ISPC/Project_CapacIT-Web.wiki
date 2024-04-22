@@ -1,6 +1,8 @@
 # MEET Sábado 13/04/2024 , 15 hs
 
-  -  Nos reunimos a través de Meet. Se reorganiza el equipo de trabajo, uniéndose 3 nuevos miembros, quedando ahora confoirmado por 9 miembros. Se detallan sus datos en https://github.com/Capacit-ISPC/Project_CapacIT-Web/wiki/Miembros-de-Equipo
+  -  Nos reunimos a través de Meet. 
+     Se reorganiza el equipo de trabajo, uniéndose 3 nuevos miembros, quedando ahora conformado por 9 miembros. 
+     Se detallan sus datos en https://github.com/Capacit-ISPC/Project_CapacIT-Web/wiki/Miembros-de-Equipo
 
   - Se comparte la información proporcionada por profesora en el primer encuentro de Práctica Profesionalizante.
 

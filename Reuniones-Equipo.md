@@ -8,7 +8,7 @@
 
   - Se comienza con el relevamiento de Proyectos anteriores. 
 
-  - Dado que se tienen 2 proyectos diferentes anteriores,  donde las dos aplicaciones no tienen relación entre sí, se decide en el equipo quedarse con la Aplicación Web de ursos y desarrollar la App móvil que se desarrollará con Java en Android Studio.
+  - Dado que se tienen 2 proyectos diferentes anteriores,  donde las dos aplicaciones no tienen relación entre sí, se decide en el equipo quedarse con la Aplicación Web de Cursos y desarrollar la App móvil que se desarrollará con Java en Android Studio.
 
   - Se define crear una Organización en Github https://github.com/Capacit-ISPC, y en ella 2 repositorios: [Project_CapacIT-Web](https://github.com/Capacit-ISPC/Project_CapacIT-Web) y [Project_CapacIT-App](https://github.com/Capacit-ISPC/Project_CapacIT-App).
 

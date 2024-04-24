@@ -12,12 +12,25 @@
 
   - Se define crear una Organización en Github https://github.com/Capacit-ISPC, y en ella 2 repositorios: [Project_CapacIT-Web](https://github.com/Capacit-ISPC/Project_CapacIT-Web) y [Project_CapacIT-App](https://github.com/Capacit-ISPC/Project_CapacIT-App).
 
- 
+  
 
 # MEET Sábado 20/04/2024 , 15 hs
 
-  - 
-  - 
+  - Se continua con el relevamiento de Proyectos anteriores.
+
+  - Se acuerda iniciar dos repositorios, uno para Aplicación Web y otro para Aplicación Móvil
+
+  - Se acuerda crear dos Project uno para repositorio de App y otro para Repositorio de Web
+
+  - Se acuerda comenzar a completar la Wiki
+
+  - Se define grupo de miembros para iniciar maquetado de App en Figma
+
+  - Del relevamiento de proyectos, se elige continuar con la Aplicación Web de Cursos, haciéndole algunas mejoras, y crear la Aplicación Móvil 
+    relacionada.
+
+  - Se acuerda comenzar a completar Documento IEEE830 y cargar Issues y milestones en ambos projects.
 
 
+# MEET Sábado 27/04/2024 , 15 hs  (A realizarse )
 

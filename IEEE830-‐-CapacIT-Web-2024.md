@@ -2,7 +2,7 @@ Especificación de requisitos de software
 
 Proyecto: 
      “CapacIT” 
-      Aplicación móvil de cursos IT
+      Aplicación Web de cursos IT
 
 # Link
 Documento IEEE830 - CapacIT Web 2024

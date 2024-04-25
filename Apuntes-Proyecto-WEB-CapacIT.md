@@ -1,5 +1,6 @@
 Clonar Repositorio:
-git clone  https://github.com/DaniBarrios22/Proyecto_Grupal-Ispc.git
+git clone  https://github.com/Capacit-ISPC/Project_CapacIT-Web.git
+
 
        FRONT-END
 1) npm install dentro de C:\...\Proyecto_Grupal-Ispc\Front-end\CapacitApp

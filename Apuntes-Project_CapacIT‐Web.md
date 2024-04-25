@@ -32,8 +32,9 @@ git clone  https://github.com/Capacit-ISPC/Project_CapacIT-Web.git
 2) Activar entorno virtual, dentro de C:\...\Project_CapacIT-Web\venv\Scripts> activate
 
 
-   (o en VSC presionar F1, >Python: Select Interpreter el recomendado con venv. Con esto queda activado en todas las nuevas terminales. Para desactivar 
-   en una terminal, volver a ruta C:\...\Proyecto_Grupal-Ispc\venv\Scripts>deactivate)
+   (o en VSC presionar F1, >Python: Select Interpreter el recomendado con venv. Con esto queda activado en todas las nuevas terminales.
+  
+   Para desactivar en una terminal, volver a ruta C:\...\Project_CapacIT-Web\venv\Scripts>deactivate)
 
 3) Agregamos requirements.txt, ejecutamos dentro de C:\...\Project_CapacIT-Web\Back-end\capacit
 

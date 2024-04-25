@@ -3,12 +3,12 @@ git clone  https://github.com/Capacit-ISPC/Project_CapacIT-Web.git
 
 
        FRONT-END
-1) npm install dentro de C:\...\Proyecto_Grupal-Ispc\Front-end\CapacitApp
+1) npm install dentro de C:\...\Project_CapacIT-Web\Front-end\CapacitApp
 
 2) npm install -g json-server (instalación global) (si no se hizo antes)
-   json-server --watch db.json   dentro de C:\...\Proyecto_Grupal-Ispc\Front-end\CapacitApp
+   json-server --watch db.json   dentro de C:\...\Project_CapacIT-Web\Front-end\CapacitApp
 
-3) Comando: ng serve -o  dentro de C:\...\Proyecto_Grupal-Ispc\Front-end\CapacitApp
+3) Comando: ng serve -o  dentro de C:\...\Project_CapacIT-Web\Front-end\CapacitApp
 
 4) Abrir http://localhost:4200/
 
@@ -24,17 +24,17 @@ git clone  https://github.com/Capacit-ISPC/Project_CapacIT-Web.git
 
 
         BACK-END
-1) Crear entorno virtual venv en carpeta de Proyecto, C:\...\Proyecto_Grupal-Ispc
+1) Crear entorno virtual venv en carpeta de Proyecto, C:\...\Project_CapacIT-Web
 
    Comando: python -m venv venv ( o py -m venv venv)
 
-2) Activar entorno virtual, dentro de C:\...\Proyecto_Grupal-Ispc\venv\Scripts> activate
+2) Activar entorno virtual, dentro de C:\...\Project_CapacIT-Web\venv\Scripts> activate
 
 
    (o en VSC presionar F1, >Python: Select Interpreter el recomendado con venv. Con esto queda activado en todas las nuevas terminales. Para desactivar 
    en una terminal, volver a ruta C:\...\Proyecto_Grupal-Ispc\venv\Scripts>deactivate)
 
-3) Agregamos requirements.txt, ejecutamos dentro de C:\...\Proyecto_Grupal-Ispc\Back-end\capacit
+3) Agregamos requirements.txt, ejecutamos dentro de C:\...\Project_CapacIT-Web\Back-end\capacit
 
    Comando: pip install -r requirements.txt
 

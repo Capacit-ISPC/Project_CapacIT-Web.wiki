@@ -6,6 +6,7 @@ git clone  https://github.com/Capacit-ISPC/Project_CapacIT-Web.git
 1) npm install dentro de C:\...\Project_CapacIT-Web\Front-end\CapacitApp
 
 2) npm install -g json-server (instalación global) (si no se hizo antes)
+
    json-server --watch db.json   dentro de C:\...\Project_CapacIT-Web\Front-end\CapacitApp
 
 3) Comando: ng serve -o  dentro de C:\...\Project_CapacIT-Web\Front-end\CapacitApp

@@ -25,5 +25,5 @@ https://docs.google.com/document/d/1HZkzoW6lNxH8oToclJkL5-Q5bUas1GDv/edit?usp=sh
    ---
 DOCUMENTO IEEE830 Previo, Contiene el historial anterior de ediciones de equipo ( sin índice)
 
- https://docs.google.com/document/d/1G3ehcwJSfM0apQLjaAhwGb7RxGl3DRGt/edit?usp=sharing&ouid=116070453315337662375&rtpof=true&sd=true)
+ https://docs.google.com/document/d/1G3ehcwJSfM0apQLjaAhwGb7RxGl3DRGt/edit?usp=sharing&ouid=116070453315337662375&rtpof=true&sd=true
 

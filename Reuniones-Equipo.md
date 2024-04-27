@@ -32,5 +32,14 @@
   - Se acuerda comenzar a completar Documento IEEE830 y cargar Issues y milestones en ambos projects.
 
 
-# MEET Sábado 27/04/2024 , 15 hs  (A realizarse )
+# MEET Sábado 27/04/2024 , 15 hs
 
+  - Se revisa la Rubrica de Sprint 0
+
+  - Se acuerda hacer revisión de IEEE830, para proceder luego a la entrega de cierre de Sprint
+
+  - Se define la modificación de mapa de Sitio de Aplicación Web
+
+  - Se acuerda comenzar a definir Tareas #TK.
+
+  - 

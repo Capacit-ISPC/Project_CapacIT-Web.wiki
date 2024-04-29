@@ -40,6 +40,18 @@
 
   - Se define la modificación de mapa de Sitio de Aplicación Web
 
-  - Se acuerda comenzar a definir Tareas #TK.
+  - Se acuerda comenzar a definir y cargar en Github Tareas #TK.
 
-  - 
+
+
+
+  # WhatsApp Lunes 29/04/2024,por la  mañana. 
+
+
+  - Se da Inicio al Sprint 0
+
+  - Se acuerda dar icomenzar con el desarrollo de la nueva App, guiándonos de los requerimientos dados en Año 2023 en módulo de Aplicaciones Móviles
+
+  - partiendo de la maquetación en Figma, se definen Activity a crear. Se reaprten entre miembros del equipo.
+
+  - Se acuerda volver a reunirnos para coordinar realizacion de próximas tareas, en Web, día Miércoles 01/05.- 

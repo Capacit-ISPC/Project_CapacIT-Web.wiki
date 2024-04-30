@@ -22,7 +22,7 @@ Se plantea la siguiente estructura de tabla en código Marckdown para realizar e
   obtenidos, se detallarán mejoras a realizar en Contraste, fuentes, imágenes, etc. 
  
    *  Resultados primera Auditoría sobre Aplicación Web de Proyecto previo:
-      - Accessibility 82%
+      - Accessibility 84%
       - Se adjunta Informe
 
 

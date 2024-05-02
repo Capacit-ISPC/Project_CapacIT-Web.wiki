@@ -21,7 +21,7 @@ Se plantea la siguiente estructura de tabla en código Marckdown para realizar e
   Se ejecutará una auditoría de accesibilidad utilizando las herramientas del desarrollador, sobre la Web de proyecto Previo. 
   En base a esos resultados obtenidos, se detallarán sugerencias de mejoras a realizar.
  
-     *  Resultados primera Auditoría sobre Aplicación Web de Proyecto previo:
+   *  Resultados primera Auditoría sobre Aplicación Web de Proyecto previo:
         - Accessibility 84%
         - Se adjunta Video : https://drive.google.com/file/d/1dcS1UtsleTn1qGY6uaDkHy1VCU5Ehn2C/view?usp=drive_link
         - Informes descargados: https://drive.google.com/file/d/1wfcJ03Uc9ZLLU3jkejiyHQ5GVAiYLWHB/view?usp=drive_link

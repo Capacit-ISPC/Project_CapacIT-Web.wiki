@@ -29,12 +29,12 @@ Todo deberá estar listo para mediados de Junio/2024.
 
 ## Preguntas iniciales
 
-¿Sigue funcional? 
-¿Se carga en el servidor?
-¿Tiene vinculación con la app móvil de alguna manera? o desde la móvil alguna pantalla para que pueda visitar la web?
-¿Qué funcionalidad como mejora superadora podrían agregar en ambas aplicaciones?
-Revisar accesibilidad
-Realizar pruebas de funcionamiento (testing) sobre todo en web que no se aplicaron
+* ¿Sigue funcional? 
+* ¿Se carga en el servidor?
+* ¿Tiene vinculación con la app móvil de alguna manera? o desde la móvil alguna pantalla para que pueda visitar la web?
+* ¿Qué funcionalidad como mejora superadora podrían agregar en ambas aplicaciones?
+* Revisar accesibilidad
+* Realizar pruebas de funcionamiento (testing) sobre todo en web que no se aplicaron
 
 Con estas preguntas pueden iniciar el relevamiento de lo que tienen desarrollado y crear las Issues para esta etapa del proyecto integral
 
@@ -59,6 +59,7 @@ Una vez conformados los grupos y definido la organización y repositorio en gith
 6- Definir la estructura de páginas en la Wiki del repositorio en github a fin de poder documentar: Nombre y apellido de los integrantes del equipo como así también los roles de cada quién, registro de ceremonias de scrum: planning, review y retrospective (para esta última es importante publicar además el plan de mejora a ejecutar en la siguiente iteración), documento IEEE830 del proyecto. 
 
 ## Rúbricas de valoración Sprint 0:
+
 *  Logra conectarse a la Organización/ repositorio GitHub.
 *  Logra agregar Issues como Historia de Usuarios.
 *  Logra agregar Milestone por Sprints: Se debe agregar un hito o milestone, que engloba al sprint con fechas de inicio y final.
@@ -93,7 +94,8 @@ Backend
 * Modelo de Caso de Uso y Diagrama de Clases .(1 mínimo. Ej. CRUD de Producto o Servicio).
 * Creación de Apis Rest para: manipular los productos (alta, baja, modificación, lectura, listar), para el carrito de compras y finalmente para lograr la autenticación (login y registro de usuario).
 
-## Rúbricas de valoración Sprint 1
+## Rúbricas de valoración Sprint 1:
+
 * Logra realizar confirmaciones en GitHub (commits)
 * Logra llevar actualizado el kanban del proyecto.
 * Logra documentar las ceremonias de planning, review y retrospective.

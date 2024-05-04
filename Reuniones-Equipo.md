@@ -1,3 +1,4 @@
+---
 # MEET Sábado 13/04/2024 , 15 hs
 
   -  Nos reunimos a través de Meet. 
@@ -12,7 +13,7 @@
 
   - Se define crear una Organización en Github https://github.com/Capacit-ISPC, y en ella 2 repositorios: [Project_CapacIT-Web](https://github.com/Capacit-ISPC/Project_CapacIT-Web) y [Project_CapacIT-App](https://github.com/Capacit-ISPC/Project_CapacIT-App).
 
-  
+---  
 
 # MEET Sábado 20/04/2024 , 15 hs
 
@@ -31,7 +32,7 @@
 
   - Se acuerda comenzar a completar Documento IEEE830 y cargar Issues y milestones en ambos projects.
 
-
+---
 # MEET Sábado 27/04/2024 , 15 hs
 
   - Se revisa la Rubrica de Sprint 0
@@ -43,7 +44,7 @@
   - Se acuerda comenzar a definir y cargar en Github Tareas #TK.
 
 
-
+---
 
   # WhatsApp Lunes 29/04/2024,por la  mañana. 
 
@@ -55,3 +56,21 @@
   - partiendo de la maquetación en Figma, se definen Activity a crear. Se reaprten entre miembros del equipo.
 
   - Se acuerda volver a reunirnos para coordinar realizacion de próximas tareas, en Web, día Miércoles 01/05.- 
+
+---
+
+# ZOOM Miércoles 01/05/2024 , 19 hs
+ 
+  - Se revisión de código de web y se debate sobre las mejoras a realizar, para distribuirnos tareas entre miembros
+  
+  - Se comienza a avanzar en cambios de estilo y diseño de Web. Seleccionando nueva paleta de colores y se acuerda revisar código para que la web sea responsive
+
+ - Se acuerda ir leyendo y haciendo aportes a los trabajos Finales de Emprendedurismo y de Tecnología y Desarrollo, a traves de un documento compartido en Drive.
+
+  - Se acuerda volver a reunirnos día Sábado 04/05/2024 para ver los avances que hayamos logrado, si se han presentado Inconvenientes que tengamos que resolver, y volver a asignar tareas y así poder avanzar con el desarrollo del proyecto.
+
+
+---
+
+# MEET Sábado 04/05/2024 , 19 hs
+

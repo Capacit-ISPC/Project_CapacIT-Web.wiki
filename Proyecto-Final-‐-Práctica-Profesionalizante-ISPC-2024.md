@@ -7,26 +7,28 @@ El objetivo de este proyecto es potenciar el desarrollo de la aplicación web y 
 
   ##   APLICACIÓN WEB
 
-Tienda e-commerce con productos y/o servicios (mínimo 5, fotos, descripción, botón de compra.)
-Registro, login y CRUD funcional de usuario y productos y/o servicios.
-Revisar enunciado del Módulo programador Web 
-Agregar un componente para direccionar a la APP o en su defecto, informativo de las prestaciones de la misma en un potencial que estuviese en Play Store/Apple Store
+ - Tienda e-commerce con productos y/o servicios (mínimo 5, fotos, descripción, botón de compra.)
+ - Registro, login y CRUD funcional de usuario y productos y/o servicios.
+ - Revisar enunciado del Módulo programador Web 
+ - Agregar un componente para direccionar a la APP o en su defecto, informativo de las prestaciones de la misma en un potencial que estuviese en Play Store/Apple Store
 
 
   ##   APLICACIÓN MÓVIL
 
-Pantalla de Activity inicial: presentación con login, y navegabilidad entre todas las activitys.
-CRUD funcional con persistencia de datos
-Revisar enunciado del Módulo de Programador de Aplicaciones Móviles
-Agregar un botón para que lo redireccione a la aplicación web/Web institucional.
+ - Pantalla de Activity inicial: presentación con login, y navegabilidad entre todas las activitys.
+ - CRUD funcional con persistencia de datos
+ - Revisar enunciado del Módulo de Programador de Aplicaciones Móviles
+ - Agregar un botón para que lo redireccione a la aplicación web/Web institucional.
+
+-- 
 Hacer hincapié en la documentación y registro correcto en GitHub de US, Sprint y Wiki
-
+-- 
 Tienen que tomar la aplicación web y la aplicación móvil, verificar que tengan vinculación entre ellas, se tienen que complementar ambas
-
+--
 Si las dos aplicaciones no tienen relación entre sí, decidir en el equipo por cual de las dos se definen, y desarrollar la otra, por ejemplo, si se quedan con la App móvil, en ese caso pueden hacer una aplicación web ecommerce con la tecnología que se sientan más a gusto (tienen que hacer un desarrollo de lo que se pidió en su momento en el módulo Programador Web. Si van a desarrollar una nueva App móvil, la tecnología queda a su elección pero con las premisas del módulo Programador de Aplicaciones Móviles.
 
 Todo deberá estar listo para mediados de Junio/2024.
-
+--
 ## Preguntas iniciales
 
 * ¿Sigue funcional? 
@@ -37,7 +39,7 @@ Todo deberá estar listo para mediados de Junio/2024.
 * Realizar pruebas de funcionamiento (testing) sobre todo en web que no se aplicaron
 
 Con estas preguntas pueden iniciar el relevamiento de lo que tienen desarrollado y crear las Issues para esta etapa del proyecto integral
-
+--
 ## Puesta en Marcha 
 Esta actividad formativa, de complejidad gradual y creciente, deberá llevarse a cabo por todos los estudiantes, mediante la supervisión de los docentes quienes orientarán la propuesta de acuerdo a las ideas innovadoras y/o de necesidades potenciales en el mundo actual.
 
@@ -102,6 +104,14 @@ Backend
 * Logra llevar actualizado el kanban del proyecto.
 * Logra documentar las ceremonias de planning, review y retrospective.
 * Logra mantener actualizado el documento de proyecto IEEE830.
+* Logra crear una App SPA
+* Logra crear componentes desde el frontend para las distintas vistas del usuario
+* Logra realizar un sistema de ruteo en Angular
+* Logra realizar formularios reactivos para registro, login y carga de productos y servicios según especificación para el frontend en el apartado anterior.
+* Logra actualizar los diagramas solicitados
+* Logra crear un registro y login de usuarios mediante el acceso a los datos de la DB
+* Logra crear un CRUD de productos y/o servicios
+
 
 # Sprint 2
 

@@ -72,5 +72,16 @@
 
 ---
 
-# MEET Sábado 04/05/2024 , 19 hs
+# MEET Sábado 04/05/2024 , 15 hs
+
+  - Se revisan las Rubricas de Sprint 1, para avanzar en proyecto principalmente de App que debemos desarrollar completo.
+
+  - Se debate sobre trabajo final a presentar en Emprendedurismo. Para ir avanzando en documento compartido que creamos a fines de ir haciendo aportes para la pre-entrega próxima del 15/05.-
+
+  - Se debate sobre trabajo final a presentar en Tecnología y Desarrollo. Para ir avanzando en documento compartido que creamos a fines de ir haciendo aportes para solicitar  profesora una corrección parcial/revisión, antes de la fecha de cierre y entrega final del mismo.-
+
+  - Se define revisar las tablas y modelos de base de datos
+
+  - Se acuerda ir asignándose tareas en tablero Kanban de Github e ir realizándolas para avanzar con App movil, principalmente.
+
 

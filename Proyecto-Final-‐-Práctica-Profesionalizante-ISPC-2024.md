@@ -20,15 +20,20 @@ El objetivo de este proyecto es potenciar el desarrollo de la aplicación web y 
  - Revisar enunciado del Módulo de Programador de Aplicaciones Móviles
  - Agregar un botón para que lo redireccione a la aplicación web/Web institucional.
 
--- 
+-
+
 Hacer hincapié en la documentación y registro correcto en GitHub de US, Sprint y Wiki
--- 
+-
+
 Tienen que tomar la aplicación web y la aplicación móvil, verificar que tengan vinculación entre ellas, se tienen que complementar ambas
---
+
+-
 Si las dos aplicaciones no tienen relación entre sí, decidir en el equipo por cual de las dos se definen, y desarrollar la otra, por ejemplo, si se quedan con la App móvil, en ese caso pueden hacer una aplicación web ecommerce con la tecnología que se sientan más a gusto (tienen que hacer un desarrollo de lo que se pidió en su momento en el módulo Programador Web. Si van a desarrollar una nueva App móvil, la tecnología queda a su elección pero con las premisas del módulo Programador de Aplicaciones Móviles.
 
+-
 Todo deberá estar listo para mediados de Junio/2024.
---
+-
+
 ## Preguntas iniciales
 
 * ¿Sigue funcional? 

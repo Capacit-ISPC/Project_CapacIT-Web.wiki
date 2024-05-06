@@ -15,6 +15,7 @@ Se plantea la siguiente estructura de tabla en código Marckdown para realizar e
 | CP5 |  Ingresar a Web CapacIT  con Usuario/Email y Contraseña válidos  | 5 |  Ingresar a Web CapacIT, ingresar Usuario/Email y Contraseña válidos, presionar Login.| Sitio de prueba Web CapacIT que esté cargado, contar con Ususario/Email y Contraseña  válidos. | Nombre de Usuario "  admin@example.com "  y Contraseña " test12345 " | Visualizar en la Web lista de Cursos | Se visualiza el el contenido de la página, Cursos. |
 | CP6 |  
 
+---
 
 ## Primera Auditoría de accesibilidad - herramientas del desarrollador
  
@@ -28,10 +29,17 @@ Se plantea la siguiente estructura de tabla en código Marckdown para realizar e
 
       En base a esos resultados obtenidos, se trabajará en mejoras a realizar.
 
+## Auditoría de accesibilidad - herramientas del desarrollador sobre proyecto Final entregable
+ 
+  Se ejecutará una auditoría de accesibilidad utilizando las herramientas del desarrollador, sobre la Web de proyecto final 
+   
+   *  Resultados primera Auditoría sobre Aplicación Web de Proyecto previo:
+        - Accessibility 
+        - Se adjunta Video: 
+        - Informes descargados:
 
 
-
-
+---
 
 
 

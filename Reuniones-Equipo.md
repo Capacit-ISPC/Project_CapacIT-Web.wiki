@@ -85,3 +85,5 @@
   - Se acuerda ir asignándose tareas en tablero Kanban de Github e ir realizándolas para avanzar con App movil, principalmente.
 
 
+# MEET Sábado 11/05/2024 , 15 hs
+

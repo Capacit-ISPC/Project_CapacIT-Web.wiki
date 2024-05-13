@@ -51,11 +51,11 @@
 
   - Se da Inicio al Sprint 0
 
-  - Se acuerda dar icomenzar con el desarrollo de la nueva App, guiándonos de los requerimientos dados en Año 2023 en módulo de Aplicaciones Móviles
+  - Se acuerda comenzar con el desarrollo de la nueva App, guiándonos de los requerimientos dados en Año 2023 en módulo de Aplicaciones Móviles
 
-  - partiendo de la maquetación en Figma, se definen Activity a crear. Se reaprten entre miembros del equipo.
+  - partiendo de la maquetación en Figma, se definen Activity a crear. Se reparten entre miembros del equipo.
 
-  - Se acuerda volver a reunirnos para coordinar realizacion de próximas tareas, en Web, día Miércoles 01/05.- 
+  - Se acuerda volver a reunirnos para coordinar realización de próximas tareas, en Web, día Miércoles 01/05.- 
 
 ---
 
@@ -82,7 +82,7 @@
 
   - Se define revisar las tablas y modelos de base de datos
 
-  - Se acuerda ir asignándose tareas en tablero Kanban de Github e ir realizándolas para avanzar con App movil, principalmente.
+  - Se acuerda ir asignándose tareas en tablero Kanban de Github e ir realizándolas para avanzar con App móvil, principalmente.
 
 
 
@@ -94,9 +94,9 @@
 
  - Se acuerda seguir avanzando en el desarrollo de la Aplicación Móvil para tener navegabilidad incorporada para la entrega de SPRINT 1
 
-- Se hace lectura de las rúbricas de Sprint 1 para revisión de los avances y de lo que haya pendiente de corregir antes del mièroles 15/05.
+- Se hace lectura de las rúbricas de Sprint 1 para revisión de los avances y de lo que esté pendiente de corregir antes del miércoles 15/05.
 
- - Se mantiene comunicación diaria y constante a través de gruop de WhatsApp
+ - Se mantiene comunicación diaria y constante a través de grupo de WhatsApp
 
 
 

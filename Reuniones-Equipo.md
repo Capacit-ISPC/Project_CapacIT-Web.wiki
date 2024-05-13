@@ -85,5 +85,22 @@
   - Se acuerda ir asignándose tareas en tablero Kanban de Github e ir realizándolas para avanzar con App movil, principalmente.
 
 
+
 # MEET Sábado 11/05/2024 , 15 hs
+
+  - Se hace revisión de documento para Trabajo Final para Emprendedurismo, para la preentrega del día 15/05. Se lee, corrige y editamos, cada punto hasta el 6.
+
+- Se acuerda sobre la realización de Lienzo Canvas (Business Model Generation).
+
+ - Se acuerda seguir avanzando en el desarrollo de la Aplicación Móvil para tener navegabilidad incorporada para la entrega de SPRINT 1
+
+- Se hace lectura de las rúbricas de Sprint 1 para revisión de los avances y de lo que haya pendiente de corregir antes del mièroles 15/05.
+
+ - Se mantiene comunicación diaria y constante a través de gruop de WhatsApp
+
+
+
+# MEET Sábado 18/05/2024 , 15 hs
+
+
 

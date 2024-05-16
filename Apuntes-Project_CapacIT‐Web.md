@@ -2,29 +2,63 @@ Clonar Repositorio:
 git clone  https://github.com/Capacit-ISPC/Project_CapacIT-Web.git
 
 
-       FRONT-END
-1) npm install dentro de C:\...\Project_CapacIT-Web\Front-end\CapacitApp
+## FRONT-END`
 
-2) npm install -g json-server (instalación global) (si no se hizo antes)
+1) Dentro de C:\...\Project_CapacIT-Web\Front-end\CapacitApp
 
-   json-server --watch db.json   dentro de C:\...\Project_CapacIT-Web\Front-end\CapacitApp
+```
+npm install 
 
-3) Comando: ng serve -o  dentro de C:\...\Project_CapacIT-Web\Front-end\CapacitApp
+```
 
-4) Abrir http://localhost:4200/
+
+2) Instalación global (si no se hizo antes)
+
+```
+npm install -g json-server 
+
+```
+dentro de C:\...\Project_CapacIT-Web\Front-end\CapacitApp
+
+```
+  json-server --watch db.json  
+
+```
+ 
+
+3) Comando dentro de C:\...\Project_CapacIT-Web\Front-end\CapacitApp
+```
+
+   ng serve -o 
+
+```
+
+
+4) Abrir 
+
+```
+http://localhost:4200/
+
+```
+
 
  
 
-**   Para prueba de pago: 
+## Para prueba de pago:
+
+```
+
   Datos de la tarjeta fake que se generó para probar el funcionamiento
   - Card Type: Visa
   - Card Number: 4032035573581451
   - Expiration Date: 09/2028
   - CVV: 952
 
+```
 
 
-        BACK-END
+
+## BACK-END
 1) Crear entorno virtual venv en carpeta de Proyecto, C:\...\Project_CapacIT-Web
 
    Comando: python -m venv venv ( o py -m venv venv)

@@ -62,45 +62,49 @@ http://localhost:4200/
 1) Crear entorno virtual venv en carpeta de Proyecto, C:\...\Project_CapacIT-Web con el comando:
 ```
    python -m venv venv ( o py -m venv venv)
+
 ```
 
 2) Comando para activar entorno virtual, dentro de C:\...\Project_CapacIT-Web\venv\Scripts y aplicar comando activate
 
-   ```
-      C:\...\Project_CapacIT-Web\venv\Scripts> activate
+```
+   C:\...\Project_CapacIT-Web\venv\Scripts> activate
 
-   ```
+```
 
 (o en VSC presionar F1, >Python: Select Interpreter (el recomendado con venv). Con esto queda activado en todas las nuevas terminales.
   
 Para desactivar en una terminal, volver a ruta C:\...\Project_CapacIT-Web\venv\Scripts y aplicar comando deactivate
-   ```
-      C:\...\Project_CapacIT-Web\venv\Scripts>deactivate
+```
+   C:\...\Project_CapacIT-Web\venv\Scripts>deactivate
    
-   ```
+```
 
 
 3) Agregamos requirements.txt, ejecutamos dentro de "C:\...\Project_CapacIT-Web\Back-end\capacit" con el comando:
-   ```
+```
 
-       pip install -r requirements.txt
+   pip install -r requirements.txt
 
-   ```
+```
 
 4) Ejecutar servidor
-   ```
-      python manage.py runserver
+```
+   python manage.py runserver
 
-   ```
+```
 
 
 5) Levantar servidor/admin :  http://127.0.0.1:8000/admin para acceder a panel de Django
+```
 
    Usuario: Administrador
    Contraseña: 1234
 
    Usuario: admin@example.com
    Contraseña  test12345
+```
 
-6) Instalar Extensión SQLite en VSC para ver BD
-   O ver  DB Bowser 
+6) Opciones para ver base de datos
+   1. Instalar Extensión SQLite en VSC 
+   2. Ver gestor de base de datos DB Bowser 

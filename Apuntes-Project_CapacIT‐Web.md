@@ -59,22 +59,40 @@ http://localhost:4200/
 
 
 ## BACK-END
-1) Crear entorno virtual venv en carpeta de Proyecto, C:\...\Project_CapacIT-Web
+1) Crear entorno virtual venv en carpeta de Proyecto, C:\...\Project_CapacIT-Web con el comando:
+```
+   python -m venv venv ( o py -m venv venv)
+```
 
-   Comando: python -m venv venv ( o py -m venv venv)
+2) Comando para activar entorno virtual, dentro de C:\...\Project_CapacIT-Web\venv\Scripts y aplicar comando activate
 
-2) Activar entorno virtual, dentro de C:\...\Project_CapacIT-Web\venv\Scripts> activate
+   ```
+      C:\...\Project_CapacIT-Web\venv\Scripts> activate
 
+   ```
 
-   (o en VSC presionar F1, >Python: Select Interpreter el recomendado con venv. Con esto queda activado en todas las nuevas terminales.
+(o en VSC presionar F1, >Python: Select Interpreter (el recomendado con venv). Con esto queda activado en todas las nuevas terminales.
   
-   Para desactivar en una terminal, volver a ruta C:\...\Project_CapacIT-Web\venv\Scripts>deactivate)
+Para desactivar en una terminal, volver a ruta C:\...\Project_CapacIT-Web\venv\Scripts y aplicar comando deactivate
+   ```
+      C:\...\Project_CapacIT-Web\venv\Scripts>deactivate
+   
+   ```
 
-3) Agregamos requirements.txt, ejecutamos dentro de C:\...\Project_CapacIT-Web\Back-end\capacit
 
-   Comando: pip install -r requirements.txt
+3) Agregamos requirements.txt, ejecutamos dentro de "C:\...\Project_CapacIT-Web\Back-end\capacit" con el comando:
+   ```
 
-4) python manage.py runserver
+       pip install -r requirements.txt
+
+   ```
+
+4) Ejecutar servidor
+   ```
+      python manage.py runserver
+
+   ```
+
 
 5) Levantar servidor/admin :  http://127.0.0.1:8000/admin para acceder a panel de Django
 

@@ -99,8 +99,19 @@
  - Se mantiene comunicación diaria y constante a través de grupo de WhatsApp
 
 
+# Miércoles 15/05/2024 se hace pre-entrega de trabajao Final de EMPRENDEDURISMO.
+
+- El responsable de equipo sube al espacio habilitado para la prenetrega el trabajo de Emprendedurismo, en formato PPT, Puntos 1 a 6.-
+
+
+# REVIEW - Meet Jueve 16/05/2024 , 18:30 hs
+
+- Se hace Review con profesora: Viviana Guillen de ISPC, participando todos los miembros del equipo.
+
+
 
 # MEET Sábado 18/05/2024 , 15 hs
 
+- Se hará planificación de Sprint 1, y asignaciones de las tareas entre los miembros de equipos, manteneinedo una subdivisión en grupo más pequeño para trabajar en proyecto Web y App.-
 
 

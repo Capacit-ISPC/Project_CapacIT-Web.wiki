@@ -112,6 +112,15 @@
 
 # MEET Sábado 18/05/2024 , 15 hs
 
-- Se hará planificación de Sprint 1, y asignaciones de las tareas entre los miembros de equipos, manteneinedo una subdivisión en grupo más pequeño para trabajar en proyecto Web y App.-
+- Se hace lectura de consignas de Trabajo final de Tecnología y Desarrollo.
+- Se hace revisión de avances en el desarrollo del trabajo, y se acuerda división de tareas para completarlo.
+- Se acuerda hacer MEET de revisión final, día Lunes 20/05 18.30 hs aprox.
+- Se acuerda hacer pre-entrega de Trabajo final el día Lunes luego de la MEET de Revisión.
+
+
+
+# Sprint Planning  - MEET Martes 21/05/2024 , 19 hs
+
+- Se hará planificación de Sprint 2, y asignaciones de las tareas entre los miembros de equipos, manteneinedo una subdivisión en grupo más pequeño para trabajar en proyecto Web y App.-
 
 

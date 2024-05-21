@@ -118,6 +118,11 @@
 - Se acuerda hacer pre-entrega de Trabajo final el día Lunes luego de la MEET de Revisión.
 
 
+# MEET Lunes 20/05/2024 , 19:30 hs
+
+- Se hace revisión del trabajo, y se procede a realizar una pre-entrega del mismo para correcciones de la profesora.
+- Se hará lectura invidual, general del mismo y se completarán los puntos en los que se requiera ampliar el dearrollo, para finalizar el trabajo final para su entrega día Lunes 27/05/2024.
+
 
 # Sprint Planning  - MEET Martes 21/05/2024 , 19 hs
 

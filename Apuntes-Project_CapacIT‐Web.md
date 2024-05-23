@@ -1,10 +1,16 @@
+# Ultima versión 23/05
+
 Clonar Repositorio:
+```
+
 git clone  https://github.com/Capacit-ISPC/Project_CapacIT-Web.git
+
+```
 
 
 ## FRONT-END`
 
-1) Dentro de C:\...\Project_CapacIT-Web\Front-end\CapacitApp
+1) Dentro de **C:\...\Project_CapacIT-Web\Front-end\CapacitApp**
 
 ```
 npm install 
@@ -12,21 +18,22 @@ npm install
 ```
 
 
-2) Instalación global (si no se hizo antes)
+2) Instalacion json-server, esto es lo para pruebas
+ - 2.a) Instalación global, si ya se hizo antes pasar a 2.b)
 
-```
-npm install -g json-server 
+  ```
+     npm install -g json-server 
 
-```
-dentro de C:\...\Project_CapacIT-Web\Front-end\CapacitApp
+  ```
+ - 2.b) Dentro de **C:/.../Project_CapacIT-Web/Front-end/CapacitApp/**
 
-```
-  json-server --watch db.json  
+  ```
+     json-server --watch db.json  
 
-```
+  ```
  
 
-3) Comando dentro de C:\...\Project_CapacIT-Web\Front-end\CapacitApp
+3) Comando dentro de **C:\...\Project_CapacIT-Web\Front-end\CapacitApp**
 ```
 
    ng serve -o 
@@ -59,29 +66,29 @@ http://localhost:4200/
 
 
 ## BACK-END
-1) Crear entorno virtual venv en carpeta de Proyecto, C:\...\Project_CapacIT-Web con el comando:
+1) Crear entorno virtual venv en carpeta de Proyecto, **C:/.../Project_CapacIT-Web/** con el comando:
 ```
    python -m venv venv ( o py -m venv venv)
 
 ```
 
-2) Comando para activar entorno virtual, dentro de C:\...\Project_CapacIT-Web\venv\Scripts y aplicar comando activate
+2) Comando para activar entorno virtual, dentro de **C:/.../Project_CapacIT-Web/venv/Scripts/** y aplicar comando activate
 
 ```
-   C:\...\Project_CapacIT-Web\venv\Scripts> activate
+   C:/.../Project_CapacIT-Web/venv/Scripts> activate
 
 ```
 
 (o en VSC presionar F1, >Python: Select Interpreter (el recomendado con venv). Con esto queda activado en todas las nuevas terminales.
   
-Para desactivar en una terminal, volver a ruta C:\...\Project_CapacIT-Web\venv\Scripts y aplicar comando deactivate
+Para desactivar en una terminal, volver a ruta **C:\...\Project_CapacIT-Web\venv\Scripts\** y aplicar comando **deactivate**
 ```
    C:\...\Project_CapacIT-Web\venv\Scripts>deactivate
    
 ```
 
 
-3) Agregamos requirements.txt, ejecutamos dentro de "C:\...\Project_CapacIT-Web\Back-end\capacit" con el comando:
+3) Instalación  requirements.txt, ejecutamos dentro de **C:/.../Project_CapacIT-Web/Back-end/** con el comando:
 ```
 
    pip install -r requirements.txt
@@ -95,7 +102,7 @@ Para desactivar en una terminal, volver a ruta C:\...\Project_CapacIT-Web\venv\S
 ```
 
 
-5) Levantar servidor/admin :  http://127.0.0.1:8000/admin para acceder a panel de Django
+5) Levantar servidor/admin :  **http://127.0.0.1:8000/admin** para acceder a panel de Django
 ```
 
    Usuario: Administrador

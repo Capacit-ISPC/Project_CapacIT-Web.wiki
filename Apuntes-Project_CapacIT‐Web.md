@@ -115,3 +115,16 @@ Para desactivar en una terminal, volver a ruta **C:/.../Project_CapacIT-Web/venv
 6) Opciones para ver base de datos
    1. Instalar Extensión SQLite en VSC 
    2. Ver gestor de base de datos DB Bowser 
+
+7) Caso de error en el paso 5)
+
+   a - Ejecutar comando **makemigrations** para crear nuevas migraciones basadas en los cambios realizados en los modelos de la aplicación.
+   ```
+      python manage.py makemigrations
+
+   ```
+   b - Ejecutar comando **migrate** se utiliza para aplicar las migraciones a la base de datos
+   ```
+      python manage.py migrate
+
+   ```

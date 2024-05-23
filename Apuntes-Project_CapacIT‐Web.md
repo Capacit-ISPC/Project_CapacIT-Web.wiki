@@ -81,7 +81,7 @@ http://localhost:4200/
 
 (o en VSC presionar F1, >Python: Select Interpreter (el recomendado con venv). Con esto queda activado en todas las nuevas terminales.
   
-Para desactivar en una terminal, volver a ruta **C:\...\Project_CapacIT-Web\venv\Scripts\** y aplicar comando **deactivate**
+Para desactivar en una terminal, volver a ruta **C:/.../Project_CapacIT-Web/venv/Scripts/** y aplicar comando **deactivate**
 ```
    C:\...\Project_CapacIT-Web\venv\Scripts>deactivate
    

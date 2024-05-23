@@ -123,7 +123,7 @@ Para desactivar en una terminal, volver a ruta **C:/.../Project_CapacIT-Web/venv
       python manage.py makemigrations
 
    ```
-   b - Ejecutar comando **migrate** se utiliza para aplicar las migraciones a la base de datos
+   b - Ejecutar comando **migrate** para aplicar las migraciones a la base de datos
    ```
       python manage.py migrate
 

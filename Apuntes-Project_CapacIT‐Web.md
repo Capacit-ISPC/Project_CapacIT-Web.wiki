@@ -66,7 +66,7 @@ http://localhost:4200/
 
 
 ## BACK-END
-1) Crear entorno virtual venv en carpeta de Proyecto, **C:/.../Project_CapacIT-Web/** con el comando:
+1) Crear entorno virtual venv en carpeta de Proyecto, **C:/.../Project_CapacIT-Web/Back-end/** con el comando:
 ```
    python -m venv venv ( o py -m venv venv)
 

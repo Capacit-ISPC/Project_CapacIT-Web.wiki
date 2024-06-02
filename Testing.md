@@ -24,15 +24,6 @@
       En base a esos resultados obtenidos, se trabajará en mejoras a realizar.
 
 
-## Auditoría de accesibilidad - herramientas del desarrollador sobre proyecto Final entregable
- 
-  Se ejecutará una auditoría de accesibilidad utilizando las herramientas del desarrollador, sobre la Web de proyecto final 
-   
-   *  Resultados primera Auditoría sobre Aplicación Web de Proyecto previo:
-        - Accessibility 
-        - Se adjunta Video: 
-        - Informes descargados:
-
 
 
 

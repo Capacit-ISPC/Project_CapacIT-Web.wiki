@@ -1,14 +1,8 @@
-# Sprint  - TESTING: 
-
-## Casos de prueba
-
-* Planificar casos de prueba para la Web a desarrollar en el proyecto.
-
+# TESTING: 
 
 ## Casos de prueba - SPRINT 2:
 
 * Adjuntamos planilla con casos de pruebas realizados: https://docs.google.com/spreadsheets/d/1Mxhy51sYHER0QT_EtJMyt6qaV-tgFGAE7iVeCEMqAxA/edit#gid=0
-
 
 
 ## Primera Auditoría de accesibilidad - herramientas del desarrollador

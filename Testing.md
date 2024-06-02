@@ -41,7 +41,7 @@ Se plantea la siguiente estructura de tabla en código Marckdown para realizar e
 
 ## Casos de prueba - SPRINT 2:
 
-*Adjuntamos planilla con casos de pruebas realizados: https://docs.google.com/spreadsheets/d/1Mxhy51sYHER0QT_EtJMyt6qaV-tgFGAE7iVeCEMqAxA/edit#gid=0
+* Adjuntamos planilla con casos de pruebas realizados: https://docs.google.com/spreadsheets/d/1Mxhy51sYHER0QT_EtJMyt6qaV-tgFGAE7iVeCEMqAxA/edit#gid=0
 
 
 

@@ -4,6 +4,18 @@
 
 * Adjuntamos planilla con casos de pruebas realizados: https://docs.google.com/spreadsheets/d/1Mxhy51sYHER0QT_EtJMyt6qaV-tgFGAE7iVeCEMqAxA/edit#gid=0
 
+## Informe de Accesibilidad - Auditoría de Herramientas del Desarrollador
+ 
+ Se realizó una auditoría de accesibilidad en el sitio web del proyecto previo utilizando las herramientas del desarrollador. La navegabilidad por teclado y los contrastes visuales fueron evaluados con especial énfasis.
+   
+   *  La auditoría arrojó un puntaje de accesibilidad del 92%, destacando un alto nivel de cumplimiento.
+        # Navegabilidad por Teclado: Confirmada como sólida, asegurando una navegación eficiente para usuarios que dependen del teclado.
+        #Contrastes Visuales: Cumplimiento satisfactorio, garantizando una experiencia visual clara y legible para todos.
+        - Se adjunta Video :https://drive.google.com/file/d/1e74GcM9aykaTePlXlfF0tX8ir3hFZ31k/view?usp=sharing
+        - Informes descargados:https://drive.google.com/file/d/1j0tS_MgC91V_zhgZjNbpxau7HtY-H-8c/view
+El sitio web del proyecto previo exhibe un alto grado de accesibilidad, reflejando el compromiso del equipo con la inclusión en línea.
+                                
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Primera Auditoría de accesibilidad - herramientas del desarrollador
  

@@ -13,7 +13,6 @@ Proyecto anterior: Wordpress, HTML5, CSS3, BOOTSTRAP, JAVASCRIPT, POO con PYTHON
 
 
 
-
 ## Autores ✒️
 Estudiantes TSDWAD de ISPC
 

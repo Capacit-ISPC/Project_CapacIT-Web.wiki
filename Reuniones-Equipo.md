@@ -114,7 +114,6 @@ https://miro.com/app/board/uXjVKGk9YGc=/
 - Se hace Review con profesora: Viviana Guillen de ISPC, participando todos los miembros del equipo.
 
 
-
 # MEET Sábado 18/05/2024 , 15 hs
 
 - Se hace lectura de consignas de Trabajo final de Tecnología y Desarrollo.

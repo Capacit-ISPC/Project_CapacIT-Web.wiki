@@ -105,11 +105,11 @@ Para desactivar en una terminal, volver a ruta **C:/.../Project_CapacIT-Web/venv
 5) Levantar servidor/admin :  **http://127.0.0.1:8000/admin** para acceder a panel de Django
 ```
 
-   Usuario: Administrador
-   Contraseña: 1234
+   Usuario: admin@capacit.com
+   Contraseña: admin12345
 
-   Usuario: admin@example.com
-   Contraseña  test12345
+   Usuario: nicolas@capacit.com
+   Contraseña  Capacit1428
 ```
 
 6) Opciones para ver base de datos

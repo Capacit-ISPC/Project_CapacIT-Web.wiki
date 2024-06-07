@@ -106,7 +106,7 @@ Para desactivar en una terminal, volver a ruta **C:/.../Project_CapacIT-Web/venv
 ```
 
    Usuario: admin@capacit.com
-   Contraseña: admin12345
+   Contraseña: admin1234
 
    Usuario: nicolas@capacit.com
    Contraseña  Capacit1428

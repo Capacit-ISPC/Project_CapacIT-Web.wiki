@@ -33,7 +33,14 @@ El sitio web del proyecto previo exhibe un alto grado de accesibilidad, reflejan
 
 ## Prueba de endpoints de la rest-api mediante swagger
 
-- levantar el backend del proyecto e ir a la url: http://localhost:8000/swagger/
+- levantar el backend del proyecto e ir a la url
+>> http://localhost:8000/swagger/
+
+- Documentación en formato json de postman:
+>> [Postman](https://github.com/Capacit-ISPC/Project_CapacIT-Web/blob/main/Documentaci%C3%B3n/CapacitApi.postman_collection.json)
+
+- Documentación en formato json de swagger:
+>> [Swagger](https://github.com/Capacit-ISPC/Project_CapacIT-Web/blob/main/Documentaci%C3%B3n/swaggerDoc.json)
 
 
 

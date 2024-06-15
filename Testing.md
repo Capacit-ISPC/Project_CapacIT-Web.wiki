@@ -29,6 +29,14 @@ El sitio web del proyecto previo exhibe un alto grado de accesibilidad, reflejan
 
       En base a esos resultados obtenidos, se trabajará en mejoras a realizar.
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Prueba de endpoints de la rest-api mediante swagger
+
+- levantar el backend del proyecto e ir a la url: http://localhost:8000/swagger/
+
+
+
 
 
 
